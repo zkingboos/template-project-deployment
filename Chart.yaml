@@ -1,0 +1,5 @@
+apiVersion: v2
+name: template-project-deployment
+description: Template project
+type: application
+version: 0.1.0
