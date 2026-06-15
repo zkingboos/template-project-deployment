@@ -15,7 +15,7 @@ spec:
       containers:
         - name: echo-server
           image: hashicorp/http-echo
-        args:
+          args:
             - "-text={{ .Values.APP_MESSAGE }}"
           ports:
             - containerPort: 5678
